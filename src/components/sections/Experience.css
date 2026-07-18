@@ -1,0 +1,37 @@
+.experience__timeline {
+  position: relative;
+  margin-top: 56px;
+  padding-left: 36px;
+}
+.experience__thread {
+  position: absolute;
+  left: 5px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--gold), transparent);
+}
+.experience__item {
+  position: relative;
+  margin-bottom: 28px;
+}
+.experience__dot {
+  position: absolute;
+  left: -36px;
+  top: 26px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 5px var(--bg-section);
+}
+.experience__card { padding: 28px 30px; }
+.experience__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.experience__role { font-size: 1.2rem; font-weight: 600; }
+.experience__company { margin-top: 6px; color: var(--gold); font-weight: 600; font-size: 0.95rem; }
+.experience__desc { margin-top: 14px; color: var(--text-secondary); line-height: 1.8; max-width: 700px; }

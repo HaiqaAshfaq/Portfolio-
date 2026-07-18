@@ -1,0 +1,45 @@
+.education__list {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.education__item {
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+.education__item:hover { transform: translateY(-3px); border-color: var(--gold); }
+.education__degree { font-size: 1.1rem; font-weight: 600; }
+.education__school { margin-top: 6px; color: var(--text-secondary); }
+
+.education__coursework-title {
+  margin-top: 56px;
+  margin-bottom: 24px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.education__coursework {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+}
+.education__course-card {
+  padding: 18px 20px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: transform 0.35s var(--ease), border-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+.education__course-card:hover { transform: translateY(-3px); border-color: var(--gold); color: var(--gold); }
